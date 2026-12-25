@@ -1,4 +1,4 @@
-# ai-qa-guide
+# ai-qa-playwright-guide
 
 Справочник: как проверять веб-приложение с AI-агентом через Playwright MCP и Playwright CLI.
 
