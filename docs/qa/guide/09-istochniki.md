@@ -2,13 +2,14 @@
 
 # Источники
 
-Ссылки собраны здесь и повторены по тексту глав. Сначала официальная документация инструмента, затем публикации о методе и ограничениях агентов.
+Ссылки собраны здесь и повторены по тексту глав: рядом с утверждением стоит источник, из которого оно взято. Сначала официальная документация инструмента, затем публикации о методе и ограничениях агентов.
 
 ## Инструменты
 
 - Playwright MCP: https://playwright.dev/mcp/introduction
 - Установка Playwright MCP: https://playwright.dev/mcp/installation
 - Возможности Playwright MCP: https://playwright.dev/mcp/capabilities
+- Snapshots Playwright MCP: https://playwright.dev/mcp/snapshots
 - Конфигурация Playwright MCP: https://playwright.dev/mcp/configuration/options
 - Репозиторий Playwright MCP: https://github.com/microsoft/playwright-mcp
 - Пакет `@playwright/mcp`: https://www.npmjs.com/package/@playwright/mcp
@@ -23,6 +24,7 @@
 - Проверка доступности в Playwright: https://playwright.dev/docs/accessibility-testing
 - Сравнение скриншотов: https://playwright.dev/docs/test-snapshots
 - Демо TodoMVC: https://demo.playwright.dev/todomvc
+- Демо TodoMVC, адрес из быстрого старта CLI: https://demo.playwright.dev/todomvc/
 - Node.js: https://nodejs.org/
 - axe-core: https://github.com/dequelabs/axe-core
 - WCAG: https://www.w3.org/WAI/standards-guidelines/wcag/
@@ -44,7 +46,7 @@
 - WebTestBench: https://arxiv.org/abs/2603.25226
 - GERALLT, exploratory GUI testing: https://arxiv.org/abs/2505.17839
 - WebProber, AI agents for web testing: https://arxiv.org/abs/2509.05197
-- Temac / ResTest, multi-agent web GUI testing: https://arxiv.org/abs/2506.00520
+- ResTest, ранее Temac, покрытие остатка функций: https://arxiv.org/abs/2506.00520
 
 ## Документация компаний про управление интерфейсом
 
